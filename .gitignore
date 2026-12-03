@@ -1,0 +1,47 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.cache
+.pytest_cache/
+.ruff_cache/
+
+# Jupyter / Colab artifacts
+.ipynb_checkpoints/
+drive/
+runs/
+real_depth_pipeline.py
+best_real_ft.txt
+
+# Logs and runtime outputs
+logs/
+baselineperformances/
+*.log
+
+# Model weights & exported binaries
+models/
+baselinemodels/
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.pb
+*.mlmodel
+
+# Large datasets, archives, videos, and generated depth/overlay files
+*.zip
+*.tgz
+*.tar
+*.tar.gz
+*.mp4
+*.npy
+dataset/rgbd_dataset_freiburg2_pioneer_360/
+dataset/metric_src/
+dataset/robot_data/
+depth_gt/
+depth_gt_smoketest/
+
+# Keep CSV label files if you want them versioned
+!depth_gt/labels.csv
+!depth_gt_smoketest/labels.csv
